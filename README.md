@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Andrew Senra"/>
-</p>
-
-<p align="center">
-  <img src="scene-lava.svg" width="100%" alt="Pixel-art game scene: Andy leaps across a lava cave toward a dragon"/>
+  <img src="banner.jpg" width="100%" alt="solvarsaurus: collage of ESP32 boards, breadboards, wires and circuit parts"/>
 </p>
 
 <details>
