@@ -37,6 +37,8 @@ I design and build systems where software meets the physical world: devices in t
 
 ### Activity
 
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contribution calendar as a 3D skyline"/>
+
 <img src="chart-daily.svg" width="100%" alt="Contribution activity, last 180 days, as daily candles"/>
 
 ![Most used languages](https://ghstats.dev/api/langs?username=solvarsaurus&layout=compact&theme=github_dark)
