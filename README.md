@@ -2,11 +2,6 @@
   <img src="banner.jpg" width="100%" alt="solvarsaurus: collage of ESP32 boards, breadboards, wires and circuit parts"/>
 </p>
 
-<details>
-<summary><b><kbd>&nbsp;&#9654;&nbsp;PRESS&nbsp;START&nbsp;</kbd></b> &nbsp;<sub>click to open the profile</sub></summary>
-
-<br/>
-
 **Senior Software Engineer** &nbsp;·&nbsp; IoT &nbsp;·&nbsp; Edge AI &nbsp;·&nbsp; Secure backend systems
 
 I design and build systems where software meets the physical world: devices in the field, video and AI at the edge, and the backend services that connect them. I care about clear architecture, tested code, and systems that fail safe. I like hard problems and teams that ship.
@@ -44,5 +39,3 @@ I design and build systems where software meets the physical world: devices in t
 ---
 
 <sub>Like something I made? [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/solvarsaurus)</sub>
-
-</details>
