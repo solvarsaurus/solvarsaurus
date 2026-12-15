@@ -28,7 +28,7 @@ I design and build systems where software meets the physical world: devices in t
 
 ### Activity
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contribution calendar as a 3D skyline"/>
+<img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="Contribution calendar as a 3D skyline"/>
 
 ### Contact
 
