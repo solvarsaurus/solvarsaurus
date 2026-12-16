@@ -6,7 +6,7 @@
 
 I design and build systems where software meets the physical world: devices in the field, video and AI at the edge, and the backend services that connect them. I care about clear architecture, tested code, and systems that fail safe. I like hard problems and teams that ship.
 
-**Currently:** preparing for the AWS Certified Solutions Architect exam.
+**Currently:** working on personal projects and seeking new opportunities
 
 ---
 
